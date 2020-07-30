@@ -8,4 +8,4 @@ Ce projet réponds aux besoin d'un client. Je développe ce projet seul.
 Je devrai tout au long de ce projet développer le backend ainsi que le frontend de l'application web.
 Une API sera mise en place pour que les deux partie de l'application puissent communiquer entre-elles.
 
-Lien vers InvoiceBook : invoicebook.meyers.eu
+Lien vers InvoiceBook : [invoicebook.meyers.eu](invoicebook.meyers.eu)
