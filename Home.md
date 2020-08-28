@@ -12,6 +12,9 @@ Lien vers InvoiceBook : [invoicebook.meyers.eu](invoicebook.meyers.eu)
 
 ## Technologies utilisees
 
-- Pour le backend, j'utilise django / rest
+- Pour le backend, j'utilise django / rest API. Ceci permet de gerer facilement les permissions d'acces au serveur. La base de donnees est en mariadb.
 - Pour le frontend, j'utilise react / bootstrap. 
 
+### Architecture des bases de donnes
+
+#### test
