@@ -15,6 +15,7 @@ Lien vers InvoiceBook : [invoicebook.meyers.eu](invoicebook.meyers.eu)
 - Pour le backend, j'utilise django / rest API. Ceci permet de gerer facilement les permissions d'acces au serveur. La base de donnees est en mariadb.
 - Pour le frontend, j'utilise react / bootstrap. 
 
-### Architecture des bases de donnes
-
-#### test
+### Architecture de la base de donnes
+ - La table utilisateurs associe a un identifiant d'utilisateur les informations personelles correspondantes. Le mot de passe y est egalement stocke sous forme hashee (bcrypt_sha256) pour prevenir d'eventuels leaks en cas de compomisation du serveur.
+- Les tables fournisseurs et clients stockent les informations qui y sont respectivement relatives. Une distinction a ete faite entre les 2 categories car les fournisseurs sont des personnes morales, alors que les clients sont des personnes physiques. Les champs stockes different donc (en particulier, les clients sont identifies par leurs noms et prenoms alors que les entreprises par leur designation sociale. )
+- La table facture sert de jointure entre les table presentees ci-dessus; une facture constitue en un record associant un identifiant d'utilisateur avec un identifiant de client ou de fournisseur.  
