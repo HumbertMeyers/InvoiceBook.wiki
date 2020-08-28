@@ -24,10 +24,14 @@ C'est en particulier sur ce dernier point que se situe mon avantage concurentiel
 
 ## Technologies utilisees
 
-- Pour le backend, j'utilise django / rest API. Ceci permet de gerer facilement les permissions d'acces au serveur. La base de donnees est en mariadb.
-- Pour le frontend, j'utilise react / bootstrap. 
+- Pour le backend, j'utilise django / rest API. Ceci permet de gerer facilement les permissions d'acces au serveur.  Cependant,  ce framework, legerement opaque dans son execution est difficile a prendre en main.
+
+- Pour le frontend, j'utilise react / bootstrap. Ces frameworks allient une grande flexibilite a un developpement rapide. Le code produit est modulaire et, grace au virtual document object model, est optimise agressivement. Venant d'un background jQuery, j'ai ete impressionne par le changement d'echelle que propose le framework : au lieus de modifier legerement le dom, il est literalement genere dans sont entierete .
 
 ### Architecture de la base de donnes
+
+  La base de donnees est en mariadb.
+
  - La table utilisateurs associe a un identifiant d'utilisateur les informations personelles correspondantes. Le mot de passe y est egalement stocke sous forme hashee (bcrypt_sha256) pour prevenir d'eventuels leaks en cas de compromisation du serveur.
 - Les tables fournisseurs et clients stockent les informations qui y sont respectivement relatives. Une distinction a ete faite entre les 2 categories car les fournisseurs sont des personnes morales, alors que les clients sont des personnes physiques. Les champs stockes different donc (en particulier, les clients sont identifies par leurs noms et prenoms alors que les entreprises par leur designation sociale. )
 - La table facture sert de jointure entre les table presentees ci-dessus; une facture constitue en un record associant un identifiant d'utilisateur avec un identifiant de client ou de fournisseur.  
@@ -35,3 +39,4 @@ C'est en particulier sur ce dernier point que se situe mon avantage concurentiel
 ### Api
 
 
+- 
