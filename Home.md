@@ -10,12 +10,28 @@ Une API sera mise en place pour que les deux partie de l'application puissent co
 
 Lien vers InvoiceBook : [invoicebook.meyers.eu](invoicebook.meyers.eu)
 
+## Objectifs
+
+La crise du covid implique une  dematerialisation de notre societe ; la solution classique, d'utiliser des factures papiers, est desormais fort contraignante, en particulier pour les independants qui desirent maintenir une compabilite privee separee de leur professionnelle.
+
+Au cours de mes interview client, j'ai determine que leur besoin etait : 
+- Un systeme de comptabilite simple a prendre en main
+- De pouvoir enregistrer des depenses et entrees, avec leur piece justificative
+- Un systeme garantissant la confidentialite des donnes stockees.
+
+C'est en particulier sur ce dernier point que se situe mon avantage concurentiel : au vu d'une relation de confiance avec mes clients, ceux ci acceptent de mon confier des donnes sensibles, avec une garantie de non vente de ces donnees.
+
+
 ## Technologies utilisees
 
 - Pour le backend, j'utilise django / rest API. Ceci permet de gerer facilement les permissions d'acces au serveur. La base de donnees est en mariadb.
 - Pour le frontend, j'utilise react / bootstrap. 
 
 ### Architecture de la base de donnes
- - La table utilisateurs associe a un identifiant d'utilisateur les informations personelles correspondantes. Le mot de passe y est egalement stocke sous forme hashee (bcrypt_sha256) pour prevenir d'eventuels leaks en cas de compomisation du serveur.
+ - La table utilisateurs associe a un identifiant d'utilisateur les informations personelles correspondantes. Le mot de passe y est egalement stocke sous forme hashee (bcrypt_sha256) pour prevenir d'eventuels leaks en cas de compromisation du serveur.
 - Les tables fournisseurs et clients stockent les informations qui y sont respectivement relatives. Une distinction a ete faite entre les 2 categories car les fournisseurs sont des personnes morales, alors que les clients sont des personnes physiques. Les champs stockes different donc (en particulier, les clients sont identifies par leurs noms et prenoms alors que les entreprises par leur designation sociale. )
 - La table facture sert de jointure entre les table presentees ci-dessus; une facture constitue en un record associant un identifiant d'utilisateur avec un identifiant de client ou de fournisseur.  
+
+### Api
+
+
